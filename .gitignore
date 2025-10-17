@@ -1,0 +1,6 @@
+ipch/
+*.vsidx
+*.suo
+*.user
+*.userosscache
+*.sln.docstates

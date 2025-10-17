@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "J9hveDRha9s=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ragaf\\OneDrive\\Рабочий стол\\tg-bot-csharp\\main-code\\main-code.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ragaf\\.nuget\\packages\\newtonsoft.json\\13.0.1\\newtonsoft.json.13.0.1.nupkg.sha512",
+    "C:\\Users\\ragaf\\.nuget\\packages\\telegram.bot\\19.0.0\\telegram.bot.19.0.0.nupkg.sha512",
+    "C:\\Users\\ragaf\\.nuget\\packages\\telegram.bot.extensions.markup\\1.0.2\\telegram.bot.extensions.markup.1.0.2.nupkg.sha512",
+    "C:\\Users\\ragaf\\.nuget\\packages\\telegram.bot.extensions.passport\\1.0.0\\telegram.bot.extensions.passport.1.0.0.nupkg.sha512",
+    "C:\\Users\\ragaf\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.17\\microsoft.windowsdesktop.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\ragaf\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.17\\microsoft.netcore.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\ragaf\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.17\\microsoft.aspnetcore.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\ragaf\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.17\\microsoft.netcore.app.host.win-x64.8.0.17.nupkg.sha512"
+  ],
+  "logs": []
+}
